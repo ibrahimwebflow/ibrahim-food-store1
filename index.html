@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartzilla</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+    <p class="hambuger" onclick="displayNav()">≣</p>
+    <nav>
+        <div class="links">
+            <h1>Cartzilla</h1>
+            <p>Home Page</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="icon">
+            <p>Search</p>
+            <p>Account</p>
+        </div>
+    </nav>
+
+    <section class="hero-1">
+            <p>#1 Food Delivery Services since 2019</p>
+            <h2>We deliver your favorite food fresh <br> & fast in <span>New-York -</span></h2>
+            <p class="hero-1-btn">View Our Foods</p>
+            <img src="hamburger-31775_640.png" alt="Hambuger" id="Hambuger">
+            <img src="dinner-3072624_640.png" alt="dinner" id="dinner">
+            <img src="bread-25205_640.png" alt="bread" id="bread">
+    </section>
+
+    <section class="hero-2">
+        <h2>Testing food in your city</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla!</p>
+
+        <div class="foods">
+            <img src="hamburger-31775_640.png" alt="">
+            <img src="dinner-3072624_640.png" alt="">
+            <img src="bread-25205_640.png" alt="">
+            <img src="hamburger-31775_640.png" alt="">
+            <img src="dinner-3072624_640.png" alt="">
+            <img src="bread-25205_640.png" alt="">
+        </div>
+    </section>
+
+    <section class="hero-3">
+        <div class="hero-3-con">
+            <h2>Order food on the go <br> with Cartizilla App</h2>
+            <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Iste dolore odio at <br> obcaecati, ab quidem?</p>
+        </div>
+
+        <div class="hero-3-image">
+            <img src="dinner-3072624_640.png" alt="">
+        </div>
+    </section>
+
+
+    <section class="hero-4">
+        <div class="hero-4-1">
+            <div class="hero-4-1-con">
+                <h2>Become a <br>courier</h2>
+                <p>Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Harum, <br> iste. Ipsa temporibus velit expedita <br>nobis.</p>
+                <p class="app-btn">Apply Now</p>
+            </div>
+            <div class="hero-4-1-img">
+                <img src="ai-generated-9692232_640.png" alt="">
+            </div>
+        </div>
+
+        <div class="hero-4-2">
+            <div class="hero-4-2-con">
+                <h2>Become a <br>Partner</h2>
+                <p>Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Harum, <br> iste. Ipsa temporibus velit expedita <br>nobis.</p>
+                <p class="app-btn">Apply Now</p>
+            </div>
+            <div class="hero-4-2-img">
+                <img src="men-chef-1514505_640.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="hero-5">
+        <h2>Popular restaurant in your area</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+
+        <div class="logo">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+            <img src="mcdonald-998495_640.png" alt="">
+        </div>
+    </section>
+
+    <footer>
+        <div class="foot1"><h2>Cartizilla</h2></div>
+
+        <div class="foot2">
+            <ul>
+                <li class="head">Join Us</li>
+                <li>Now</li>
+                <li>Now</li>
+                <li>Now</li>
+                <li>Now</li>
+            </ul>
+        </div>
+
+        <div class="foot3">
+            <ul>
+                <li class="head">Let us have you</li>
+                <li>Now</li>
+                <li>Now</li>
+                <li>Now</li>
+            </ul>
+        </div>
+
+        <div class="foot4">
+            <ul>
+                <li class="head">Contact US</li>
+                <li>Now</li>
+                <li>Now</li>
+                <li>Now</li>
+                <li>Now</li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        const hambuger = document.querySelector('.hambuger');
+        const nav = document.querySelector('nav');
+
+        function displayNav() {
+            if (nav.style.display === 'block') {
+                nav.style.display = 'none';
+            } else {
+                nav.style.display = 'block';
+            }
+
+            console.log('executed')
+            
+        }
+    </script>
+</body>
+
+</html>
